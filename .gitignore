@@ -1,0 +1,31 @@
+ # Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Conda env (never commit this — gigabytes of binaries)
+finetune-coach/
+env/
+venv/
+
+# Personal training data — contains your cover letters
+datasets/*.jsonl
+
+# Trained model adapters (large binary files)
+runs/
+
+# SQLite database
+coach.db
+*.db
+
+# Streamlit cache
+.streamlit/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
